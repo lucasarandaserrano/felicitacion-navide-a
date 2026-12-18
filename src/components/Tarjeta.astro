@@ -1,0 +1,22 @@
+---
+const { de, para, mensaje } = Astro.props;
+---
+
+<section>
+  <h2>Para {para}</h2>
+  <p>{mensaje}</p>
+  <p>Con cariño, {de}</p>
+</section>
+
+<style>
+  section {
+    background-color: white;
+    color: black;
+    padding: 1rem;
+    margin: 1rem 0;
+  }
+
+  h2 {
+    color: red;
+  }
+</style>

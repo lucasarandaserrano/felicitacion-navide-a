@@ -1,16 +1,26 @@
 ---
+import Layout from "../layouts/Layout.astro";
+import Cabecera from "../components/Cabecera.astro";
+import Tarjeta from "../components/Tarjeta.astro";
+import Deseos from "../components/Deseos.astro";
+import Pie from "../components/Pie.astro";
+import Nevada from "../components/Nevada.jsx";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout titulo="Felicitación navideña">
+  <Cabecera />
+
+  <main>
+    <Nevada client:load />
+
+    <Tarjeta
+      de="Lucas"
+      para="mi familia y mis amigos"
+      mensaje="Os deseo una Navidad llena de amor, risas y paz. ¡Gracias por estar siempre a mi lado!"
+    />
+
+    <Deseos />
+  </main>
+
+  <Pie />
+</Layout>
